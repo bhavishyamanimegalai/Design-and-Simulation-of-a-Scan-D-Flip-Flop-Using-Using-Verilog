@@ -150,6 +150,6 @@ endmodule
 ## Results
 Successfully designed the 3 bit LFSR using Verilog HDL.
 Simulated the design using Synopsys VCS and verified the output.
-Observed correct addition functionality for all test cases.
+Observed correct addition functionality for all test cases
 
 
